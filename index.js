@@ -13,7 +13,12 @@ const app = express();
 /* -------------------- CORS -------------------- */
 app.use(
   cors({
-    origin: "http://localhost:3000",
+    origin: [
+      "http://localhost:3000",
+      "https://foodarsh.netlify.app"  // add your Netlify domain here
+    ],
+    methods: ["GET", "POST", "PUT", "DELETE"],
+    credentials: true
   })
 );
 
